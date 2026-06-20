@@ -96,6 +96,7 @@ CartSystem_EXTERNAL_OBJECTS =
 bin/CartSystem: CMakeFiles/CartSystem.dir/main.cpp.o
 bin/CartSystem: CMakeFiles/CartSystem.dir/build.make
 bin/CartSystem: lib/libPaymentInterfaceLib.a
+bin/CartSystem: lib/libCartSystemLib.a
 bin/CartSystem: CMakeFiles/CartSystem.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/nikhilkumar/Desktop/Projects/designPatterns/DesignPatterns/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable bin/CartSystem"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/CartSystem.dir/link.txt --verbose=$(VERBOSE)

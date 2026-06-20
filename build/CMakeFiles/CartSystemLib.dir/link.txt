@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libCartSystemLib.a CMakeFiles/CartSystemLib.dir/CartSystem.cpp.o
+/usr/bin/ranlib lib/libCartSystemLib.a

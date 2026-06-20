@@ -1,1 +1,1 @@
-/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/CartSystem.dir/main.cpp.o -o bin/CartSystem  lib/libPaymentInterfaceLib.a
+/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/CartSystem.dir/main.cpp.o -o bin/CartSystem  lib/libPaymentInterfaceLib.a lib/libCartSystemLib.a
