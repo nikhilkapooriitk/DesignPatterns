@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libPaymentInterfaceLib.a CMakeFiles/PaymentInterfaceLib.dir/PaymentInterface.cpp.o
+/usr/bin/ranlib lib/libPaymentInterfaceLib.a
